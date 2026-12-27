@@ -249,7 +249,6 @@ elif menu == "Live Results":
 
     show_results_dashboard()
 
-
 # ==========================================
 # ADMIN DASHBOARD
 # ==========================================
@@ -258,13 +257,18 @@ elif menu == "Admin Dashboard":
 
     if admin_login():
 
-        col1, col2 = st.columns([5, 1])
+        with st.container(key="admin_logout_area"):
 
-        with col2:
+            col1, col2 = st.columns([5, 1])
 
-            if st.button(
-                "🚪 Logout", use_container_width=True, key="admin_logout_button"
-            ):
-                admin_logout()
+            with col2:
+                if st.button(
+                    "Logout",
+                    key="admin_logout_button",
+                    type="primary",
+                    use_container_width=True
+                ):
+                    admin_logout()
+                    st.rerun()
 
         show_admin_dashboard()
