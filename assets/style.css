@@ -1,0 +1,1074 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #0B1120;
+    --sidebar: #111827;
+    --card: #172033;
+    --blue: #3B82F6;
+    --purple: #8B5CF6;
+    --text: #F8FAFC;
+    --muted: #94A3B8;
+    --border: #263449;
+}
+
+/* Main application */
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 0.5rem;
+    padding-bottom: 1.5rem;
+    max-width: 1400px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--text);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: var(--text) !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.5px;
+}
+
+/* Paragraphs */
+p, label, .stMarkdown {
+    color: var(--muted);
+}
+
+/* Cards and containers */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea {
+    background: #0F172A !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+    min-height: 45px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button {
+    background: linear-gradient(110deg, var(--blue), var(--purple));
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    min-height: 45px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* Sidebar navigation */
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: transparent;
+    padding: 8px 10px;
+    border-radius: 9px;
+    margin-bottom: 5px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: #1E293B;
+}
+
+/* Success, error and info messages */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+/* Event code */
+.stCode {
+    background: #0F172A !important;
+    border: 1px solid var(--blue);
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: var(--border) !important;
+}
+
+/* Metrics */
+div[data-testid="stMetric"] {
+    background: var(--card);
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+div[data-testid="stMetricValue"] {
+    color: var(--text);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+/* Responsive spacing */
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1.2rem;
+    }
+}
+
+/* Streamlit header and toolbar */
+header[data-testid="stHeader"] {
+    background: #0B1120;
+}
+
+/* Sidebar branding */
+section[data-testid="stSidebar"] h1 {
+    background: linear-gradient(90deg, #3B82F6, #A78BFA);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Main content background */
+.stApp {
+    background: #0B1120;
+}
+
+/* Remove unwanted white backgrounds */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #172033 !important;
+    border: 1px solid #263449 !important;
+    border-radius: 15px !important;
+}
+
+/* ==========================================
+   LIVEPULSE ADMIN DASHBOARD IMPROVEMENTS
+========================================== */
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #172033,
+        #1e293b
+    );
+    border: 1px solid #334155;
+    padding: 18px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: #3B82F6;
+    transform: translateY(-3px);
+}
+
+/* Dashboard headings */
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    font-weight: 500;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #334155;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    border-color: #60A5FA;
+    color: #60A5FA;
+}
+
+/* Section spacing */
+div[data-testid="stVerticalBlock"] > div {
+    gap: 0.8rem;
+}
+
+/* Sidebar background */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #111827 0%,
+        #0f172a 55%,
+        #111c32 100%
+    ) !important;
+    border-right: 1px solid #263449;
+}
+
+/* Sidebar content spacing */
+section[data-testid="stSidebar"] > div {
+    padding-top: 0.2rem;
+}
+
+/* Brand heading */
+section[data-testid="stSidebar"] h1 {
+    font-size: 25px !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+    color: #60a5fa !important;
+}
+
+/* Sidebar text */
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] span {
+    color: #cbd5e1;
+}
+
+/* Main menu heading */
+section[data-testid="stSidebar"] h5 {
+    color: #94a3b8 !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Navigation radio group */
+section[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 9px !important;
+}
+
+/* Individual navigation item */
+section[data-testid="stSidebar"] [role="radiogroup"] label {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    padding: 11px 13px;
+    min-height: 45px;
+    transition: all 0.2s ease;
+}
+
+/* Navigation hover */
+section[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+}
+
+/* Selected navigation item */
+section[data-testid="stSidebar"] [role="radiogroup"]
+label:has(input:checked) {
+    background: linear-gradient(
+        100deg,
+        rgba(59, 130, 246, 0.22),
+        rgba(139, 92, 246, 0.16)
+    ) !important;
+    border: 1px solid #3b82f6 !important;
+    box-shadow: 0 3px 12px rgba(37, 99, 235, 0.12);
+}
+
+/* Selected navigation text */
+section[data-testid="stSidebar"] [role="radiogroup"]
+label:has(input:checked) p,
+section[data-testid="stSidebar"] [role="radiogroup"]
+label:has(input:checked) span {
+    color: #93c5fd !important;
+    font-weight: 700 !important;
+}
+
+/* Hide default radio circles */
+section[data-testid="stSidebar"] [role="radiogroup"]
+label > div:first-child {
+    display: none !important;
+}
+
+/* Sidebar divider */
+section[data-testid="stSidebar"] hr {
+    border-color: #3b4e69 !important;
+    margin-top: 18px;
+    margin-bottom: 16px;
+}
+
+/* Sidebar captions */
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    color: #64748b !important;
+    font-size: 12px;
+}
+
+/* Sidebar status card */
+.lp-status-card {
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1e293b
+    );
+    border: 1px solid #334b70;
+    border-radius: 13px;
+    padding: 14px;
+    margin-top: 12px;
+}
+
+.lp-status-title {
+    color: #94a3b8 !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+.lp-status-online {
+    color: #4ade80 !important;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Footer */
+.lp-sidebar-footer {
+    color: #64748b !important;
+    font-size: 12px;
+    text-align: center;
+    padding-top: 15px;
+}
+
+/* Prevent unwanted white sidebar elements */
+
+section[data-testid="stSidebar"] .stMarkdown {
+    background: transparent !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    background: transparent !important;
+}
+
+section[data-testid="stSidebar"] p {
+    background: transparent;
+}
+
+/* ==========================================
+   HOST DASHBOARD - STATISTICS CARDS
+========================================== */
+
+/* Main metric card */
+div[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #172554 0%,
+        #1E293B 55%,
+        #1E1B4B 100%
+    ) !important;
+
+    border: 1px solid rgba(96, 165, 250, 0.25) !important;
+    border-radius: 18px !important;
+
+    padding: 24px 22px !important;
+
+    min-height: 145px;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-5px);
+
+    border-color: #60A5FA !important;
+
+    box-shadow: 0 12px 30px rgba(59, 130, 246, 0.16);
+}
+
+/* Card labels */
+div[data-testid="stMetricLabel"] {
+    color: #CBD5E1 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+/* Card values */
+div[data-testid="stMetricValue"] {
+    color: #F8FAFC !important;
+    font-size: 27px !important;
+    font-weight: 650 !important;
+    letter-spacing: -0.5px;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+/* Supporting text */
+div[data-testid="stMetricDelta"] {
+    font-size: 11px !important;
+}
+
+/* Metric delta, if used */
+div[data-testid="stMetricDelta"] {
+    font-size: 13px !important;
+}
+
+/* Metric icons and labels */
+div[data-testid="stMetricLabel"] p {
+    color: #CBD5E1 !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    div[data-testid="stMetric"] {
+        padding: 18px !important;
+        min-height: 120px;
+    }
+
+    div[data-testid="stMetricValue"] {
+        font-size: 29px !important;
+    }
+}
+
+
+/* ==========================================
+   LIVEPULSE - CREATE EVENT BUTTON
+========================================== */
+
+/* Main Create Event button */
+div[data-testid="stFormSubmitButton"] button {
+    background: linear-gradient(
+        110deg,
+        #2563EB 0%,
+        #6366F1 50%,
+        #9333EA 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+
+    border: none !important;
+    border-radius: 12px !important;
+
+    min-height: 52px !important;
+    padding: 12px 25px !important;
+
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.4px !important;
+
+    box-shadow:
+        0 5px 15px rgba(59, 130, 246, 0.25),
+        0 3px 10px rgba(147, 51, 234, 0.15) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* Button text */
+div[data-testid="stFormSubmitButton"] button p {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Hover effect */
+div[data-testid="stFormSubmitButton"] button:hover {
+    background: linear-gradient(
+        110deg,
+        #3B82F6 0%,
+        #6366F1 50%,
+        #A855F7 100%
+    ) !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 22px rgba(59, 130, 246, 0.40),
+        0 5px 15px rgba(147, 51, 234, 0.25) !important;
+}
+
+/* Click effect */
+div[data-testid="stFormSubmitButton"] button:active {
+    transform: scale(0.98);
+}
+
+/* Keyboard focus */
+div[data-testid="stFormSubmitButton"] button:focus-visible {
+    outline: 2px solid #A78BFA !important;
+    outline-offset: 3px !important;
+}
+
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(
+        110deg,
+        #2563EB 0%,
+        #6366F1 50%,
+        #9333EA 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+
+    border: 1px solid rgba(147, 197, 253, 0.5) !important;
+
+    border-radius: 14px !important;
+
+    padding: 15px 30px !important;
+
+    min-height: 54px !important;
+
+    font-size: 16px !important;
+
+    font-weight: 750 !important;
+
+    letter-spacing: 0.4px !important;
+
+    box-shadow:
+        0 5px 15px rgba(59, 130, 246, 0.25),
+        0 0 20px rgba(99, 102, 241, 0.12) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* Hover effect */
+div.stButton > button[kind="primary"]:hover {
+    background: linear-gradient(
+        110deg,
+        #3B82F6,
+        #7C3AED,
+        #A855F7
+    ) !important;
+
+    border-color: #A5B4FC !important;
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 10px 25px rgba(59, 130, 246, 0.35),
+        0 0 25px rgba(139, 92, 246, 0.25) !important;
+
+    color: #FFFFFF !important;
+}
+
+/* Active / Click effect */
+div.stButton > button[kind="primary"]:active {
+    transform: scale(0.97) !important;
+}
+
+/* Button text */
+div.stButton > button[kind="primary"] p {
+    color: #FFFFFF !important;
+    font-weight: 750 !important;
+}
+
+/* Close Poll button */
+div.stButton > button[kind="secondary"]:has(p) {
+    border-radius: 12px !important;
+}
+
+/* Red gradient button */
+div.stButton > button:has(p) {
+    transition: all 0.25s ease !important;
+}
+
+/* Target Close Poll using a dedicated wrapper class */
+.close-poll-btn div.stButton > button {
+    background: linear-gradient(
+        110deg,
+        #DC2626,
+        #EF4444,
+        #F87171
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: 1px solid #F87171 !important;
+    border-radius: 12px !important;
+    min-height: 48px !important;
+    font-size: 14px !important;
+    font-weight: 750 !important;
+    letter-spacing: 0.3px !important;
+
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.20) !important;
+    transition: all 0.25s ease !important;
+}
+
+/* Hover effect */
+.close-poll-btn div.stButton > button:hover {
+    background: linear-gradient(
+        110deg,
+        #B91C1C,
+        #DC2626,
+        #EF4444
+    ) !important;
+
+    border-color: #FCA5A5 !important;
+    color: #FFFFFF !important;
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 9px 22px rgba(239, 68, 68, 0.35) !important;
+}
+
+/* Click effect */
+.close-poll-btn div.stButton > button:active {
+    transform: scale(0.97) !important;
+}
+
+/* Button text */
+.close-poll-btn div.stButton > button p {
+    color: #FFFFFF !important;
+    font-weight: 750 !important;
+}
+
+
+/* ==========================================
+   PREMIUM CLOSE POLL BUTTON
+========================================== */
+
+.close-poll-btn {
+    background: linear-gradient(
+        135deg,
+        rgba(127, 29, 29, 0.20),
+        rgba(30, 41, 59, 0.95)
+    );
+
+    border: 1px solid rgba(248, 113, 113, 0.35);
+    border-radius: 17px;
+
+    padding: 12px;
+    margin: 15px 0;
+
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.20);
+
+    transition: all 0.3s ease;
+}
+
+.close-poll-btn:hover {
+    border-color: rgba(248, 113, 113, 0.75);
+
+    box-shadow:
+        0 8px 28px rgba(239, 68, 68, 0.16),
+        0 0 15px rgba(239, 68, 68, 0.08);
+}
+
+/* Button design */
+.close-poll-btn div.stButton > button {
+    width: 100%;
+
+    min-height: 54px;
+
+    background: linear-gradient(
+        110deg,
+        #991B1B,
+        #DC2626,
+        #EF4444
+    ) !important;
+
+    border: 1px solid rgba(252, 165, 165, 0.65) !important;
+
+    border-radius: 12px !important;
+
+    color: #FFFFFF !important;
+
+    font-size: 15px !important;
+
+    font-weight: 800 !important;
+
+    letter-spacing: 0.6px !important;
+
+    box-shadow:
+        0 5px 15px rgba(220, 38, 38, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
+
+    transition: all 0.3s ease !important;
+}
+
+/* Hover animation */
+.close-poll-btn div.stButton > button:hover {
+    background: linear-gradient(
+        110deg,
+        #B91C1C,
+        #EF4444,
+        #F87171
+    ) !important;
+
+    border-color: #FCA5A5 !important;
+
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 10px 25px rgba(239, 68, 68, 0.35),
+        0 0 18px rgba(239, 68, 68, 0.18) !important;
+}
+
+/* Click animation */
+.close-poll-btn div.stButton > button:active {
+    transform: scale(0.97) !important;
+}
+
+/* Button text */
+.close-poll-btn div.stButton > button p {
+    color: #FFFFFF !important;
+    font-size: 15px !important;
+    font-weight: 800 !important;
+}
+
+/* Remove extra button spacing */
+.close-poll-btn div.stButton {
+    margin: 0 !important;
+}
+
+/* ==========================================
+   REFRESH RESULTS BUTTON
+========================================== */
+
+div.stButton > button[kind="secondary"] {
+    color: #FFFFFF !important;
+}
+
+div.stButton > button[kind="secondary"] p {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Hover text color */
+div.stButton > button[kind="secondary"]:hover {
+    color: #FFFFFF !important;
+}
+
+div.stButton > button[kind="secondary"]:hover p {
+    color: #FFFFFF !important;
+}
+
+
+/* ==========================================
+   LIVEPULSE ADMIN - EXPORT REPORT BUTTONS
+========================================== */
+
+/* Active export buttons */
+div[class*="st-key-export_questions_button"] button,
+div[class*="st-key-export_poll_button"] button {
+
+    width: 100% !important;
+    min-height: 58px !important;
+    padding: 13px 20px !important;
+
+    background: linear-gradient(
+        110deg,
+        #2563EB 0%,
+        #6366F1 50%,
+        #9333EA 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: 1px solid rgba(147, 197, 253, 0.45) !important;
+    border-radius: 14px !important;
+
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
+
+    box-shadow:
+        0 5px 15px rgba(59, 130, 246, 0.20),
+        0 0 18px rgba(99, 102, 241, 0.10) !important;
+
+    transition: all 0.25s ease !important;
+}
+
+/* Button text */
+div[class*="st-key-export_questions_button"] button p,
+div[class*="st-key-export_poll_button"] button p {
+    color: #FFFFFF !important;
+    font-weight: 700 !important;
+}
+
+/* Hover effect */
+div[class*="st-key-export_questions_button"] button:hover,
+div[class*="st-key-export_poll_button"] button:hover {
+
+    background: linear-gradient(
+        110deg,
+        #1D4ED8,
+        #4F46E5,
+        #7E22CE
+    ) !important;
+
+    border-color: #A5B4FC !important;
+    transform: translateY(-3px) !important;
+
+    box-shadow:
+        0 9px 24px rgba(59, 130, 246, 0.30),
+        0 0 20px rgba(147, 51, 234, 0.15) !important;
+}
+
+/* Click effect */
+div[class*="st-key-export_questions_button"] button:active,
+div[class*="st-key-export_poll_button"] button:active {
+    transform: scale(0.98) !important;
+}
+
+/* Disabled button appearance */
+div[class*="st-key-export_questions_button"] button:disabled,
+div[class*="st-key-export_poll_button"] button:disabled {
+
+    opacity: 1 !important;
+
+    background: linear-gradient(
+        110deg,
+        #26364D,
+        #34445C
+    ) !important;
+
+    color: #CBD5E1 !important;
+    border: 1px solid #475569 !important;
+
+    cursor: not-allowed !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Disabled button text */
+div[class*="st-key-export_questions_button"] button:disabled p,
+div[class*="st-key-export_poll_button"] button:disabled p {
+    color: #CBD5E1 !important;
+}
+
+/* ==========================================
+   LIVEPULSE - INPUT PLACEHOLDER STYLING
+========================================== */
+
+/* Text input placeholders */
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder,
+.stNumberInput input::placeholder,
+.stDateInput input::placeholder,
+.stTimeInput input::placeholder {
+    color: #94A3FF !important;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+}
+
+/* Select box placeholder and selected text */
+.stSelectbox div[data-baseweb="select"] input {
+    color: #E2E8F0 !important;
+}
+
+.stSelectbox div[data-baseweb="select"] input::placeholder {
+    color: #94A3FF !important;
+    opacity: 1 !important;
+}
+
+/* Input field text */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+.stDateInput input,
+.stTimeInput input {
+    color: #F1F5F9 !important;
+    caret-color: #818CF8 !important;
+}
+
+/* Input field focus effect */
+.stTextInput input:focus,
+.stTextArea textarea:focus,
+.stNumberInput input:focus,
+.stDateInput input:focus,
+.stTimeInput input:focus {
+    border-color: #818CF8 !important;
+    box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.18) !important;
+}
+
+/* Placeholder hover/focus consistency */
+.stTextInput input:focus::placeholder,
+.stTextArea textarea:focus::placeholder {
+    color: #A5B4FC !important;
+}
+
+/* ==========================================
+   LIVEPULSE - VOTING ANALYTICS
+========================================== */
+
+.voting-analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 18px 0 25px 0;
+}
+
+/* Analytics cards */
+.voting-card {
+    position: relative;
+    overflow: hidden;
+    padding: 23px;
+    min-height: 155px;
+    border-radius: 17px;
+    border: 1px solid #334155;
+    background: linear-gradient(145deg, #18243B, #111C30);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+    transition: all 0.3s ease;
+}
+
+/* Decorative glow */
+.voting-card::after {
+    content: "";
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    right: -45px;
+    top: -50px;
+    border-radius: 50%;
+    background: rgba(99, 102, 241, 0.12);
+    filter: blur(10px);
+}
+
+/* Hover effect */
+.voting-card:hover {
+    transform: translateY(-5px);
+    border-color: #818CF8;
+    box-shadow: 0 10px 28px rgba(79, 70, 229, 0.18);
+}
+
+/* Blue card */
+.voting-card-blue {
+    background: linear-gradient(
+        135deg,
+        #172554,
+        #1E3A8A,
+        #17243B
+    );
+    border-color: #3657A6;
+}
+
+/* Purple card */
+.voting-card-purple {
+    background: linear-gradient(
+        135deg,
+        #312E81,
+        #581C87,
+        #1E1B4B
+    );
+    border-color: #6845A5;
+}
+
+/* Card icon */
+.voting-card-icon {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+/* Card label */
+.voting-card-label {
+    color: #C7D2FE;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+/* Main number */
+.voting-card-value {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+/* Description */
+.voting-card-description {
+    color: #CBD5E1;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* Detailed report heading */
+div[data-testid="stMarkdownContainer"] h4 {
+    color: #E2E8F0;
+    font-weight: 750;
+}
+
+/* Responsive cards */
+@media (max-width: 650px) {
+    .voting-analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   PROFESSIONAL TABLE HEADINGS
+========================================== */
+
+/* Pandas Styler table headings */
+.stDataFrame th,
+.stTable th {
+    background: linear-gradient(
+        110deg,
+        #1E3A8A,
+        #4338CA,
+        #6D28D9
+    ) !important;
+
+    color: #FFFFFF !important;
+    font-size: 13px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.5px !important;
+    text-transform: capitalize !important;
+    padding: 14px 12px !important;
+    border-bottom: 2px solid #818CF8 !important;
+}
+
+/* Table heading hover */
+.stDataFrame th:hover,
+.stTable th:hover {
+    background: linear-gradient(
+        110deg,
+        #2563EB,
+        #7C3AED
+    ) !important;
+}
+
+/* Main Menu - Scrollable Content */
+section[data-testid="stSidebar"] div[data-testid="stSidebarContent"] {
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Keep the Main Menu section within the available height */
+section[data-testid="stSidebar"] .main-menu {
+    max-height: calc(100vh - 220px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 6px;
+}
+
+/* Scrollbar styling */
+section[data-testid="stSidebar"] .main-menu::-webkit-scrollbar {
+    width: 5px;
+}
+
+section[data-testid="stSidebar"] .main-menu::-webkit-scrollbar-thumb {
+    background: #52658a;
+    border-radius: 10px;
+}
+
+section[data-testid="stSidebar"] .main-menu::-webkit-scrollbar-track {
+    background: transparent;
+}

@@ -1,0 +1,28 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# Local database
+database/live_qa.db
+
+# Temporary files
+*.log
+.DS_Store
+
+# Generated exports
+*.csv
